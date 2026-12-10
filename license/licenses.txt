@@ -1,0 +1,4 @@
+- chess.js: BSD 2-Clause – LICENSE https://github.com/jhlywa/chess.js/blob/master/LICENSE
+- Jint: BSD 2-Clause – LICENSE.txt https://github.com/sebastienros/jint/blob/main/LICENSE.txt
+- Esprima: BSD 3-Clause – LICENSE.txt https://raw.githubusercontent.com/sebastienros/esprima-dotnet/main/LICENSE.txt
+- Stockfish 18: GNU GPL v3 – Copying.txt https://github.com/official-stockfish/Stockfish/blob/sf_18/Copying.txt
