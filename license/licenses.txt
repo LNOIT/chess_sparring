@@ -2,3 +2,29 @@
 - Jint: BSD 2-Clause – LICENSE.txt https://github.com/sebastienros/jint/blob/main/LICENSE.txt
 - Esprima: BSD 3-Clause – LICENSE.txt https://raw.githubusercontent.com/sebastienros/esprima-dotnet/main/LICENSE.txt
 - Stockfish 18: GNU GPL v3 – Copying.txt https://github.com/official-stockfish/Stockfish/blob/sf_18/Copying.txt
+
+Merida Chess Piece Graphics
+==========================
+
+Original Merida design: Armando Hernández Marroquín
+
+PNG images: Eric De Mund
+
+Source: pgn4web project
+https://sourceforge.net/projects/pgn4web/
+
+Original PNG collection:
+http://ixian.com/chess/jin-piece-sets
+
+Licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+Full license text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License and attribution information:
+https://sourceforge.net/p/pgn4web/wiki/Credits_and_License/
+
+The PNG images are distributed without modification.
